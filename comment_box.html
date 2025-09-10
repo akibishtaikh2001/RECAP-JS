@@ -7,10 +7,30 @@
 </head>
 <body>
     <h1>Please add your comment</h1>
-    <div>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum hic perspiciatis expedita, labore ad nesciunt vero. Omnis, aliquid. Magni earum impedit reiciendis architecto dignissimos est perspiciatis culpa inventore et? Quos!</p>
-        <p>Minima fugiat, amet, neque repellendus odio officiis cum explicabo excepturi doloribus consequuntur, perspiciatis possimus aspernatur! Ad esse praesentium deserunt tenetur, alias similique. Veritatis magni nulla repellendus ad eligendi rem placeat?</p>
-        <p>Facere, placeat? Sit a maxime libero sequi odio repellat aspernatur, voluptatibus saepe modi adipisci. Impedit ex, perspiciatis, atque suscipit aliquid hic voluptate nemo a quisquam in ut illo nobis magni!</p>
+    <div id='comment_container'>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nam similique repudiandae ipsam assumenda eius et illum tempora, necessitatibus eaque nobis placeat temporibus vitae praesentium enim nesciunt dignissimos commodi nemo vel qui. At accusantium dolore esse sapiente veritatis corporis rem, tenetur harum iusto tempora. Necessitatibus totam dicta, ratione hic dolor reiciendis!</p>
+        <p>Fuga impedit, voluptates consectetur aliquam, amet eligendi vel sapiente fugit beatae inventore saepe nam atque. Ex eligendi maxime, minus commodi inventore dolorum reiciendis. Impedit illum, ipsum laborum quod quasi ratione culpa molestias expedita, officiis reprehenderit totam in eius omnis saepe eum numquam velit minima veritatis? Nostrum necessitatibus laboriosam delectus officiis.</p>
+        <p>Sed neque deleniti provident vitae expedita, porro inventore dolores officia autem earum labore odio commodi tenetur ad impedit vel! Repellat dolore, nisi consectetur consequatur asperiores consequuntur temporibus expedita! Iure corrupti sint vel voluptates culpa, omnis quidem possimus molestias totam? Odio ad adipisci optio delectus sapiente et error consequatur esse doloribus!</p>
     </div>
+    <div>
+        <textarea name="" id="new_comment" cols="60" rows="5"></textarea>
+        <br>
+        <button id="btn_post">Post</button>
+    </div>
+    <script>
+        document.getElementById('btn_post').addEventListener('click', ()=>{
+            
+            const commentBox = document.getElementById('new_comment');
+            const newComment = commentBox.value;
+
+            const commentContainer = document.getElementById('comment_container');
+            const p = document.createElement('p');
+            p.innerText = newComment;
+            commentContainer.appendChild(p);
+
+            // clear the text area
+            commentBox.value = '';
+        })
+    </script>
 </body>
 </html>
